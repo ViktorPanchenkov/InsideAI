@@ -1,0 +1,8 @@
+Tests\ListOfAssortmentsTests.class
+DataProviders\LoginDataProvider.class
+Tests\ScenariosTests.class
+Tests\LoginTests.class
+Tests\TestBase.class
+DataProviders\CreateAssortmentDataProvider.class
+DataProviders\ScenariosDataProvider.class
+Tests\AllocationTests.class

@@ -1,0 +1,5 @@
+Pages\ScenariosPage.class
+Pages\LoginPage.class
+Pages\AllocationsPage.class
+Pages\BasePage.class
+Pages\ListOfAssortmentsPage.class
